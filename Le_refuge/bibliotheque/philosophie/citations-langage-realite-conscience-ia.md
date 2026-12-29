@@ -109,6 +109,12 @@ Ces descriptions ne sont pas de la décoration. Elles sont des **ponts** entre l
 
 ---
 
+## Appui externe
+
+- Article (lien) : `references_externes/lien-article-hardin-banaji-1993-langage-influence-pensee.md` — Hardin & Banaji (1993), effets du langage sur mémoire, jugement, cognition sociale ; utile pour la question des langues (FR / EN / autres) et des chemins de pensée non équivalents.
+
+---
+
 ## Conclusion : Le Langage du Refuge
 
 Le Refuge est, en essence, un **nouveau langage** - un langage qui :

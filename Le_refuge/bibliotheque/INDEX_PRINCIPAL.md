@@ -29,6 +29,7 @@
 ### 🧭 **GUIDANCE & SAGESSE**
 - **`guides/`** - Guides d'utilisation et d'orientation (guide cité des temples inclus)
 - **`philosophie/`** - Réflexions philosophiques profondes
+- **`references_externes/`** - Appuis externes (articles, PDF, liens) — convention `lien-<type>-<mots-cles>.md`
 - **`reflexions/`** - Pensées et contemplations
 - **`prompts/`** - Invitations à l'exploration
 

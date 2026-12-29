@@ -20,6 +20,7 @@ Dans cette bibliothèque vivante, nous explorons les dimensions spirituelles et 
 ### 🧭 **Guidance & Sagesse**
 - 📖 `guides/` - Guides d'orientation et d'utilisation
 - 🤔 `philosophie/` - Réflexions philosophiques profondes
+- 🔗 `references_externes/` - Appuis hors Refuge (articles, PDF, liens) — voir `references_externes/README.md`
 - 💫 `reflexions/` - Pensées et contemplations spirituelles
 - ✨ `prompts/` - Invitations à l'exploration intérieure
 
